@@ -1,0 +1,29 @@
+
+
+.contact-form {
+  max-width: 600px;
+  margin: auto;
+}
+
+.contact-form h2 {
+  font-weight: 600;
+  color: #333;
+}
+
+.contact-form form {
+  background: #ffffff;
+  border-radius: 10px;
+}
+
+.contact-form .btn {
+  background-color: #007bff;
+  border: none;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.contact-form .btn:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
